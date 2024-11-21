@@ -1,6 +1,10 @@
 TODO
 - compare speed between mutable and immutable calculations 
-- add progress indicator 
+- add progress indicator
+- add some stats 
+  - plot generation time (for Mandelbrot Set and Sierpinski Triangle)
+  - fps for JULIA
+  - triangle number (for Sierpinski triangle)
 - move calculations to worker (it should improve responsiveness)
 - add memoization to sierpinski function
 - why after vite build it slows down ?
